@@ -42,4 +42,11 @@ Now export it to GitHub:
 - App.css, index.css - clean up
 - App.jsx - remove main code
 
+# 6. Install tailwindcss: https://v3.tailwindcss.com/docs/guides/create-react-app
+- npm install -D tailwindcss@3
+- npx tailwindcss init
+- follow all steps till last hello world example
+
+
+
 
