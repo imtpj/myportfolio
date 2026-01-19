@@ -20,11 +20,11 @@ If you are developing a production application, we recommend using TypeScript wi
 cd ~/projects   # or anywhere outside an existing repo
 
 # 2. Create Vite app
-npm create vite@latest my-vite-app
+- npm create vite@latest my-vite-app
 
-cd my-vite-app
-npm install
-npm run dev
+- cd my-vite-app
+- npm install
+- npm run dev
 
 
 Now export it to GitHub:
@@ -37,4 +37,9 @@ Now export it to GitHub:
 - git branch -M main
 - git remote add origin https://github.com/<username>/my-vite-app.git
 - git push -u origin main
+
+# 5. Remove boilerplate code
+- App.css, index.css - clean up
+- App.jsx - remove main code
+
 
