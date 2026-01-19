@@ -29,11 +29,12 @@ npm run dev
 
 Now export it to GitHub:
 # 3. Initialize git
-git init
-git add .
-git commit -m "Initial commit"
+- git init
+- git add .
+- git commit -m "Initial commit"
 
 # 4. Create an empty repo on GitHub (no README, no .gitignore)
-git branch -M main
-git remote add origin https://github.com/<username>/my-vite-app.git
-git push -u origin main
+- git branch -M main
+- git remote add origin https://github.com/<username>/my-vite-app.git
+- git push -u origin main
+
