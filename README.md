@@ -47,6 +47,14 @@ Now export it to GitHub:
 - npx tailwindcss init
 - follow all steps till last hello world example
 
+# 7. Install npm packages
+- toastify - npm i react-toastify
+- typing effect - npm i react-typing-effect
+- tilt - npm i react-parallax-tilt
+- npm i react-router-dom
 
-
+# 8. Changes
+1. Add Components - Navbar, About, Experience, Work, Skills, Education, Contact
+2. Add postcss.config.js to fix tailwind css rendering
+3. 
 
