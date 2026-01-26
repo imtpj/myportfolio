@@ -56,5 +56,11 @@ Now export it to GitHub:
 # 8. Changes
 1. Add Components - Navbar, About, Experience, Work, Skills, Education, Contact
 2. Add postcss.config.js to fix tailwind css rendering
-3. 
+3. add package toastify, typing effect, parallax tilt, router dom
+4. Add title and icon
+5. import all components, add line grid, bg color
+6. Remove boiler plate code from main.jsx
+7. Add title and icon comptable with different view size
+8. Add index.html to support tailwind css
+
 
