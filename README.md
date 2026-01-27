@@ -52,6 +52,7 @@ Now export it to GitHub:
 - typing effect - npm i react-typing-effect
 - tilt - npm i react-parallax-tilt
 - npm i react-router-dom
+-  npm i react-icons
 
 # 8. Changes
 1. Add Components - Navbar, About, Experience, Work, Skills, Education, Contact

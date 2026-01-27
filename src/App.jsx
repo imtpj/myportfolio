@@ -11,7 +11,7 @@ import Footer from "./components/Footer/Footer";
 
 const App = () => {
   return (
-    // Background Colour
+    // page canvas.
     <div className="bg-[#050414]">
 
        {/* <BlurBlob position={{ top: '35%', left: '20%' }} size={{ width: '30%', height: '40%' }} /> */}
