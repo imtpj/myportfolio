@@ -49,7 +49,7 @@ Now export it to GitHub:
 
 # 7. Install npm packages
 - toastify - npm i react-toastify
-- typing effect - npm i react-typing-effect
+- typing effect - npm i react-simple-typewriter
 - tilt - npm i react-parallax-tilt
 - npm i react-router-dom
 -  npm i react-icons
